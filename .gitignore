@@ -1,0 +1,52 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.pkl
+
+# ---- Virtual Environment ----
+venv/
+.env/
+.venv/
+
+# ---- Environment Files (Secrets) ----
+*.env
+.env.local
+config.json
+credentials.json
+
+# ---- Logs ----
+*.log
+logs/
+log/
+debug.log
+
+# ---- OS / Editor Files ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- Build / Cache ----
+dist/
+build/
+*.egg-info/
+.cache/
+.mypy_cache/
+.pytest_cache/
+
+# ---- Slack / Runtime Temp Files ----
+slack_tmp/
+*.tmp
+*.pid
+
+# ---- Notebook ----
+*.ipynb_checkpoints
+
+# ---- Generated Data ----
+cache/
+data/
+temp/

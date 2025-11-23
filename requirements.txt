@@ -1,0 +1,5 @@
+fastapi
+python-dotenv
+slack_sdk
+google-generativeai
+httpx
